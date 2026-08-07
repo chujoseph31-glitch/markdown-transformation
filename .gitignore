@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# PyInstaller 构建产物
+build/
+dist/
+*.spec
+
+# 测试输出
+test_out/
+
+# 图标中间文件
+icon_tmp.ico
